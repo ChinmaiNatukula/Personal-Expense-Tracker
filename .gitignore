@@ -1,0 +1,50 @@
+
+# Java compiled files
+*.class
+*.jar
+*.war
+
+# Build folders
+bin/
+target/
+build/
+out/
+
+# Eclipse IDE
+.metadata/
+.settings/
+.classpath
+.project
+.loadpath
+.recommenders/
+
+# IntelliJ / VS Code
+.idea/
+.vscode/
+*.iml
+
+# Tomcat server files
+Servers/
+work/
+temp/
+logs/
+
+# Temporary files
+*.log
+*.tmp
+*.bak
+.DS_Store
+Thumbs.db
+
+# Environment and sensitive credentials
+.env
+.env.*
+!.env.example
+secrets.properties
+
+# Database backups
+*.sql.bak
+*.dump
+
+# OS files
+Desktop.ini
