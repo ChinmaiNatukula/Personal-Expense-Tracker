@@ -4,7 +4,7 @@ A web-based **Personal Expense Tracker** developed using Java, JDBC, Servlets, J
 
 The application provides two separate modules: **User Dashboard** and **Admin Dashboard**. Users can register, log in, add, view, update, and delete their personal expenses. Admins can manage registered users, view expenses across the application, and monitor overall expense activities.
 
-## 🚀 Project Overview
+##  Project Overview
 
 The main objective of this project is to develop a simple and user-friendly web application for managing daily financial activities.
 
@@ -17,7 +17,7 @@ The application follows MVC architecture and uses JDBC to connect the Java appli
 - Perform CRUD operations on expense records.
 - Monitor and manage expenses efficiently.
 
-## 🛠️ Technologies Used
+##  Technologies Used
 
 | Technology | Purpose |
 |---|---|
@@ -33,9 +33,9 @@ The application follows MVC architecture and uses JDBC to connect the Java appli
 | Eclipse IDE | Development environment |
 | MySQL Workbench | Database management |
 
-## ✨ Features
+##  Features
 
-### 👤 User Module
+###  User Module
 - User Registration
 - User Login and Logout
 - User Dashboard
@@ -46,7 +46,7 @@ The application follows MVC architecture and uses JDBC to connect the Java appli
 - View Personal Expense History
 - Manage Personal Expenses
 
-### 🛡️ Admin Module
+###  Admin Module
 - Separate Admin Login
 - Admin Dashboard
 - View Registered Users
@@ -55,7 +55,7 @@ The application follows MVC architecture and uses JDBC to connect the Java appli
 - Manage Expense Records
 - Monitor Overall Expense Activities
 
-### 📊 Expense Management
+###  Expense Management
 - Add expense amount and category.
 - Store expense date and description.
 - View expense details.
@@ -63,9 +63,8 @@ The application follows MVC architecture and uses JDBC to connect the Java appli
 - Delete unwanted expense records.
 - Maintain expense information in MySQL.
 
-## 📂 Project File Structure
+##  Project File Structure
 
-```text
 Personal-Expense-Tracker/
 │
 ├── src/
@@ -121,8 +120,6 @@ Personal-Expense-Tracker/
 └── pom.xml
 ```
 
-*Note: This is a logical example of the project structure. Actual filenames and folders may differ depending on your Eclipse project configuration.*
-
 ## Project Architecture
 
 This project follows the **MVC (Model-View-Controller)** architecture.
@@ -135,7 +132,6 @@ This project follows the **MVC (Model-View-Controller)** architecture.
 
 ### Application Workflow
 
-```text
           User / Admin
                 |
                 v
@@ -155,7 +151,6 @@ This project follows the **MVC (Model-View-Controller)** architecture.
                 |
                 v
         User / Admin Dashboard
-```
 
 ## 🗄️ Database Configuration
 
@@ -221,9 +216,9 @@ File → Import → Existing Projects into Workspace.
 
 **Step 9:** Open your browser:
 
-```text
+
 http://localhost:8080/Expense_Tracker/
-```
+
 
 ## 📚 Learning Outcomes
 
