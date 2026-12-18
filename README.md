@@ -1,4 +1,4 @@
-# 💰 Personal Expense Tracker
+#  Personal Expense Tracker
 
 A web-based **Personal Expense Tracker** developed using Java, JDBC, Servlets, JSP, HTML, CSS, JavaScript, and MySQL. This application helps users manage their daily expenses, maintain financial records, and monitor their spending activities.
 
@@ -123,7 +123,7 @@ Personal-Expense-Tracker/
 
 *Note: This is a logical example of the project structure. Actual filenames and folders may differ depending on your Eclipse project configuration.*
 
-## 🏗️ Project Architecture
+## Project Architecture
 
 This project follows the **MVC (Model-View-Controller)** architecture.
 
@@ -249,7 +249,7 @@ Through this project, I gained practical knowledge of:
 - Advanced expense filtering and searching.
 - Monthly spending notifications.
 
-## 👩‍💻 Developer
+##  Developer
 
 **Natukula Chinmai**
 
@@ -259,5 +259,4 @@ Project: [Personal Expense Tracker](https://github.com/ChinmaiNatukula/Personal-
 
 ---
 
-⭐ If you find this project useful, consider giving this repository a star!
 
